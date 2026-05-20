@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<DialogPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.yemekplani.controller.MenuEditDialogController"
+            stylesheets="@modern-theme.css">
+    <content>
+        <VBox spacing="15" styleClass="edit-dialog">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <!-- Tatil Checkbox -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <CheckBox fx:id="tatilCheckBox" text="Resmi Tatil"/>
+            </HBox>
+
+            <VBox spacing="5">
+                <Label text="Ana Yemek:" styleClass="field-label"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="anaYemekField" promptText="Ana yemek adı girin" HBox.hgrow="ALWAYS"/>
+                    <Spinner fx:id="anaYemekSpinner" prefWidth="80" initialValue="0" min="0" max="5000"/>
+                </HBox>
+            </VBox>
+
+            <VBox spacing="5">
+                <Label text="Çorba:" styleClass="field-label"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="corbaField" promptText="Çorba adı girin" HBox.hgrow="ALWAYS"/>
+                    <Spinner fx:id="corbaSpinner" prefWidth="80" initialValue="0" min="0" max="5000"/>
+                </HBox>
+            </VBox>
+
+            <VBox spacing="5">
+                <Label text="Yan Yemek:" styleClass="field-label"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="yanYemekField" promptText="Yan yemek adı girin" HBox.hgrow="ALWAYS"/>
+                    <Spinner fx:id="yanYemekSpinner" prefWidth="80" initialValue="0" min="0" max="5000"/>
+                </HBox>
+            </VBox>
+
+            <VBox spacing="5">
+                <Label text="Tatlı:" styleClass="field-label"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="tatliField" promptText="Tatlı adı girin" HBox.hgrow="ALWAYS"/>
+                    <Spinner fx:id="tatliSpinner" prefWidth="80" initialValue="0" min="0" max="5000"/>
+                </HBox>
+            </VBox>
+
+
+            <!-- YENİ: Diğer alan -->
+            <VBox spacing="5">
+                <Label text="Diğer:" styleClass="field-label"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="digerField" promptText="Diğer yemek adı girin" HBox.hgrow="ALWAYS"/>
+                    <Spinner fx:id="digerSpinner" prefWidth="80" initialValue="0" min="0" max="5000"/>
+                </HBox>
+            </VBox>
+
+
+            <HBox spacing="10" alignment="CENTER_RIGHT" styleClass="calorie-info">
+                <Label text="Toplam Kalori:" styleClass="calorie-label"/>
+                <Label fx:id="totalCalorieLabel" text="0" styleClass="calorie-value"/>
+            </HBox>
+        </VBox>
+    </content>
+</DialogPane>
+

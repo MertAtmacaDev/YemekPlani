@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<VBox spacing="20" styleClass="root" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.yemekplani.controller.MonthViewController"
+      stylesheets="@modern-theme.css">
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <padding>
+            <Insets top="5" right="5" bottom="10" left="10" />
+        </padding>
+        <Label text="Aylık Yemek Takvimi" styleClass="title"/>
+    </HBox>
+    <VBox styleClass="card" spacing="15">
+        <HBox spacing="15" alignment="CENTER_LEFT">
+            <Label text="Başlangıç tarihi:"/>
+            <DatePicker fx:id="startDatePicker"/>
+            <Label text="Bitiş tarihi:"/>
+            <DatePicker fx:id="endDatePicker"/>
+            <Button text="Menü Oluştur" onAction="#generateMenu" styleClass="button">
+            </Button>
+            <Button text="PDF Olarak Kaydet" onAction="#generatePDF" styleClass="button secondary"/>
+        </HBox>
+    </VBox>
+    <StackPane fx:id="loadingPane" visible="false" managed="false">
+        <VBox spacing="10" alignment="CENTER" styleClass="card">
+            <ProgressIndicator prefWidth="40" prefHeight="40"/>
+            <Label text="Menü Oluşturuluyor..." style="-fx-font-weight: bold;"/>
+        </VBox>
+    </StackPane>
+    <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+        <GridPane fx:id="calendarGrid" hgap="15" vgap="15" styleClass="calendar-grid">
+            <!-- Burası otomatik dolduralacak -->
+        </GridPane>
+    </ScrollPane>
+</VBox>
+

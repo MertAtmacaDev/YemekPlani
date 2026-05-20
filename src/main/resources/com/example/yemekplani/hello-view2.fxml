@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+
+<BorderPane styleClass="root" xmlns="http://javafx.com/javafx/17.0.6"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.yemekplani.controller.HelloController"
+            stylesheets="@modern-theme.css">
+
+    <top>
+        <HBox styleClass="header" alignment="CENTER_LEFT">
+            <HBox alignment="CENTER_LEFT" HBox.hgrow="ALWAYS" spacing="10">
+                <ImageView fitHeight="30" fitWidth="30" preserveRatio="true">
+                    <Image url="@icons/restaurant.png"/>
+                </ImageView>
+                <Label text="Yemek Planlama" styleClass="app-title"/>
+            </HBox>
+        </HBox>
+    </top>
+
+    <left>
+        <VBox styleClass="sidebar" spacing="5">
+            <padding>
+                <Insets top="20" bottom="20"/>
+            </padding>
+
+            <VBox styleClass="nav-menu" spacing="5" VBox.vgrow="ALWAYS">
+
+                <Button fx:id="addMealBtn" text="Yemek Ekle/Sil" onAction="#openAddMealView" styleClass="nav-button">
+                    <graphic>
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/add-meal.png"/>
+                        </ImageView>
+                    </graphic>
+                </Button>
+
+                <Button fx:id="foodTypeBtn" text="Yemek Türü Seçimi" onAction="#openFoodTypeWindow" styleClass="nav-button">
+                    <graphic>
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/food-type.png"/>
+                        </ImageView>
+                    </graphic>
+                </Button>
+
+                <Button fx:id="monthViewBtn" text="Aylık Takvim" onAction="#openMonthView" styleClass="nav-button">
+                    <graphic>
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar.png"/>
+                        </ImageView>
+                    </graphic>
+                </Button>
+            </VBox>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area">
+            <VBox spacing="20">
+                <Label text="Ana Sayfa" styleClass="title"/>
+
+                <HBox spacing="20" VBox.vgrow="ALWAYS">
+                    <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                        <Label text="Tüm Yemekler" styleClass="subtitle"/>
+                        <TableView fx:id="yemekTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="colId" prefWidth="50" text="ID"/>
+                                <TableColumn fx:id="colAd" prefWidth="150" text="Yemek"/>
+                                <TableColumn fx:id="colKat" prefWidth="120" text="Kategori"/>
+                                <TableColumn fx:id="colKal" prefWidth="80" text="Kalori"/>
+                            </columns>
+                        </TableView>
+                        <Button text="Seçili Yemekleri Engelle" onAction="#blockSelectedFoods" styleClass="button danger"/>
+                    </VBox>
+
+                    <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                        <Label text="Engellenen Yemekler" styleClass="subtitle"/>
+                        <TableView fx:id="blockedFoodTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="colBlockedId" prefWidth="50" text="ID"/>
+                                <TableColumn fx:id="colBlockedName" prefWidth="200" text="Yemek"/>
+                            </columns>
+                        </TableView>
+                        <Button text="Seçili Yemeklerin Engelini Kaldır" onAction="#unblockSelectedFoods" styleClass="button"/>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </StackPane>
+    </center>
+</BorderPane>
+
+

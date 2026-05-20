@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<HBox spacing="20" styleClass="root" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.yemekplani.controller.FoodTypeController"
+      stylesheets="@modern-theme.css">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <VBox styleClass="card" minWidth="350" HBox.hgrow="NEVER">
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <ImageView fitHeight="24" fitWidth="24" preserveRatio="true">
+                <Image url="@icons/food-type.png"/>
+            </ImageView>
+            <Label text="Yemek Türü Seçimi" styleClass="subtitle"/>
+        </HBox>
+
+        <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+            <VBox spacing="15" styleClass="v-box">
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Pazartesi" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="pztEt" text="Et"/>
+                        <CheckBox fx:id="pztSebze" text="Sebze"/>
+                        <CheckBox fx:id="pztBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="pztKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pztCorba" text="Çorba"/>
+                    </HBox>
+
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pztYan" text="Yan Yemek"/>
+                    </HBox>
+
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pztTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pztDiger" text="Diğer"/>
+                    </HBox>
+
+                </VBox>
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Salı" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="saliEt" text="Et"/>
+                        <CheckBox fx:id="saliSebze" text="Sebze"/>
+                        <CheckBox fx:id="saliBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="saliKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="saliCorba" text="Çorba"/>
+                    </HBox>
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="saliYan" text="Yan Yemek"/>
+                    </HBox>
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="saliTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="saliDiger" text="Diğer"/>
+                    </HBox>
+                </VBox>
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Çarşamba" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="crsEt" text="Et"/>
+                        <CheckBox fx:id="crsSebze" text="Sebze"/>
+                        <CheckBox fx:id="crsBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="crsKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="crsCorba" text="Çorba"/>
+                    </HBox>
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="crsYan" text="Yan Yemek"/>
+                    </HBox>
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="crsTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="crsDiger" text="Diğer"/>
+                    </HBox>
+                </VBox>
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Perşembe" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="prsEt" text="Et"/>
+                        <CheckBox fx:id="prsSebze" text="Sebze"/>
+                        <CheckBox fx:id="prsBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="prsKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="prsCorba" text="Çorba"/>
+                    </HBox>
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="prsYan" text="Yan Yemek"/>
+                    </HBox>
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="prsTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="prsDiger" text="Diğer"/>
+                    </HBox>
+                </VBox>
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Cuma" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="cumaEt" text="Et"/>
+                        <CheckBox fx:id="cumaSebze" text="Sebze"/>
+                        <CheckBox fx:id="cumaBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="cumaKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cumaCorba" text="Çorba"/>
+                    </HBox>
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cumaYan" text="Yan Yemek"/>
+                    </HBox>
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cumaTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cumaDiger" text="Diğer"/>
+                    </HBox>
+                </VBox>
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Cumartesi" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="cmrtsEt" text="Et"/>
+                        <CheckBox fx:id="cmrtsSebze" text="Sebze"/>
+                        <CheckBox fx:id="cmrtsBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="cmrtsKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cmrtsCorba" text="Çorba"/>
+                    </HBox>
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cmrtsYan" text="Yan Yemek"/>
+                    </HBox>
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cmrtsTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="cmrtsDiger" text="Diğer"/>
+                    </HBox>
+                </VBox>
+
+                <VBox styleClass="card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                            <Image url="@icons/calendar22.png"/>
+                        </ImageView>
+                        <Label text="Pazar" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    <Label text="Ana Kategoriler" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <FlowPane hgap="10" vgap="5">
+                        <CheckBox fx:id="pazarEt" text="Et"/>
+                        <CheckBox fx:id="pazarSebze" text="Sebze"/>
+                        <CheckBox fx:id="pazarBakliyat" text="Bakliyat"/>
+                        <CheckBox fx:id="pazarKiyma" text="Kıyma"/>
+                    </FlowPane>
+                    <Label text="Çorba" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pazarCorba" text="Çorba"/>
+                    </HBox>
+                    <Label text="Yan Yemek" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pazarYan" text="Yan Yemek"/>
+                    </HBox>
+                    <Label text="Tatlı" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pazarTatli" text="Tatlı"/>
+                    </HBox>
+
+                    <Label text="Diğer" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                    <HBox spacing="10">
+                        <CheckBox fx:id="pazarDiger" text="Diğer"/>
+                    </HBox>
+                </VBox>
+
+            </VBox>
+        </ScrollPane>
+
+        <Button text="Hepsini Kaydet" onAction="#handleSaveAll" styleClass="button">
+            <graphic>
+                <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                    <Image url="@icons/save.png"/>
+                </ImageView>
+            </graphic>
+        </Button>
+    </VBox>
+
+    <VBox styleClass="card" minWidth="350" HBox.hgrow="ALWAYS">
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <ImageView fitHeight="24" fitWidth="24" preserveRatio="true">
+                <Image url="@icons/list.png"/>
+            </ImageView>
+            <Label text="Seçili Yemek Listesi" styleClass="subtitle"/>
+        </HBox>
+        <TableView fx:id="selectedTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colDay" prefWidth="120" text="Gün"/>
+                <TableColumn fx:id="colFood" prefWidth="300" text="Yemek Türü"/>
+            </columns>
+        </TableView>
+    </VBox>
+</HBox>
+
+
+

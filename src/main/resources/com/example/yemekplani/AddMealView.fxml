@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<VBox spacing="20" styleClass="root" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.yemekplani.controller.AddMealController"
+      stylesheets="@modern-theme.css">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left = "15"/>
+    </padding>
+    <HBox alignment="CENTER_LEFT" spacing="10">
+
+        <Label text="Yeni Yemek Ekle" styleClass="title"/>
+    </HBox>
+    <HBox spacing="20" VBox.vgrow="ALWAYS">
+        <VBox styleClass="card" spacing="15" maxWidth="500" HBox.hgrow="NEVER">
+            <VBox spacing="5">
+                <Label text="Yemek Adı"/>
+                <TextField fx:id="foodNameField" promptText="Yemek adını girin"/>
+            </VBox>
+            <VBox spacing="5">
+                <VBox spacing="5">
+                    <fx:define>
+                        <ToggleGroup fx:id="categoryGroup"/>
+                    </fx:define>
+                    <Label text="Ana Yemekler" style="-fx-font-weight: bold; -fx-text-fill: #4CAF50; -fx-padding: 5 0 2 0;"/>
+
+                    <VBox spacing="10">
+                        <RadioButton text="Et" toggleGroup="$categoryGroup"/>
+                        <RadioButton text="Sebze" toggleGroup="$categoryGroup"/>
+                        <RadioButton text="Bakliyat" toggleGroup="$categoryGroup"/>
+                        <RadioButton text="Kıyma" toggleGroup="$categoryGroup"/>
+                    </VBox>
+
+                    <Label text="Diğer Kategoriler" style="-fx-font-weight: bold; -fx-text-fill: #2196F3; -fx-padding: 10 0 2 0;"/>
+
+                    <VBox spacing="5">
+                        <RadioButton text="Çorba" toggleGroup="$categoryGroup"/>
+                        <RadioButton text="Yan Yemek" toggleGroup="$categoryGroup"/>
+                        <RadioButton text="Tatlı" toggleGroup="$categoryGroup"/>
+                        <RadioButton text="Diğer" toggleGroup="$categoryGroup"/>
+                    </VBox>
+
+                </VBox>
+            </VBox>
+            <VBox spacing="5">
+                <Label text="Kalori"/>
+                <Spinner fx:id="calorieSpinner" prefWidth="150" initialValue="0" min="0" max="5000"/>
+            </VBox>
+            <VBox spacing="10">
+                <Button fx:id="foodSave" text="Kaydet" onAction="#handleSave" styleClass="button" maxWidth="Infinity"/>
+                <Button fx:id="foodDelete" text="Sil" onAction="#handleDelete" styleClass="button danger" maxWidth="Infinity"/>
+            </VBox>
+        </VBox>
+        <VBox styleClass="card" HBox.hgrow="ALWAYS">
+            <Label text="Mevcut Yemekler" styleClass="subtitle"/>
+            <TableView fx:id="mealTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colId" prefWidth="50" text="ID"/>
+                    <TableColumn fx:id="colName" prefWidth="150" text="Yemek"/>
+                    <TableColumn fx:id="colCategory" prefWidth="100" text="Kategori"/>
+                    <TableColumn fx:id="colCalorie" prefWidth="80" text="Kalori"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </HBox>
+</VBox>
+
+
